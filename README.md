@@ -1,22 +1,24 @@
-<p align="center">
-  <img src="images/banner.webp" alt="Ghulam Mohiodin, full-stack engineer for payments, AI and SaaS products" width="100%">
-</p>
+<img src="images/hero.svg" width="100%" alt="Ghulam Mohiodin. I build payments that add up, AI that shows its source, mobile and web apps, and products from start to finish.">
 
-I build complete products: the API and database, the payments, the dashboards, and the web or mobile app people use. My background is the MERN stack, and over more than four years I have added Python and AI to it. Koarge and CiteWidget are live, and WearOwn is open to testers.
+I am a full-stack engineer. I take a product from the first screen to the server it runs on: the web and mobile apps, the API and database, the payments and the AI. I started with the MERN stack more than four years ago and now also work in Python, React Native and Rust.
 
 <p>
-  <a href="https://www.upwork.com/freelancers/~01327e1dc1437b0ebc"><img src="https://img.shields.io/badge/Hire_me_on_Upwork-14A800?style=for-the-badge" alt="Hire me on Upwork" height="32"></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/ghulammohiodin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" height="32"></a>
+<a href="https://www.upwork.com/freelancers/~01327e1dc1437b0ebc"><img src="images/upwork.svg" height="40" alt="Hire me on Upwork"></a>&nbsp;
+<a href="https://www.linkedin.com/in/ghulammohiodin/"><img src="images/linkedin.svg" height="40" alt="LinkedIn"></a>
 </p>
 
 ## Products
 
-### Koarge: checkout inside Framer
+<p>
+<a href="https://koarge.com"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-koarge-dark.svg"><img src="images/card-koarge-light.svg" width="420" alt="Koarge, live: card checkout inside Framer sites, paid straight to the seller's Stripe account"></picture></a>
+<a href="https://citewidget.com"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-citewidget-dark.svg"><img src="images/card-citewidget-light.svg" width="420" alt="CiteWidget, live: AI chat that answers from a company's PDFs and shows the page that proves it"></picture></a>
+<a href="https://wearown.com"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-wearown-dark.svg"><img src="images/card-wearown-light.svg" width="420" alt="WearOwn, open to testers: a wardrobe app that makes outfits from the clothes a woman already owns"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-dhaaba-dark.svg"><img src="images/card-dhaaba-light.svg" width="420" alt="Mera Dhaaba, private code: diners scan a QR code at the table, order, and follow the order live until it is ready"></picture>
+</p>
 
-<a href="https://koarge.com"><img src="images/koarge.webp" alt="Koarge home page: Real Checkout, Right Inside Framer" width="100%"></a>
-
-Koarge lets people sell from a Framer site. Buyers pay by card on the page, and the money goes to the seller's own Stripe account.
+<details>
+<summary><b>How Koarge is built</b></summary>
+<br>
 
 I built all five parts: the Framer plugin, the API, the website, the seller dashboard and the admin dashboard.
 
@@ -27,13 +29,11 @@ I built all five parts: the Framer plugin, the API, the website, the seller dash
 
 `Node.js` `Express` `PostgreSQL` `Drizzle` `Stripe Connect` `Next.js` `React` `Socket.io`
 
-**[koarge.com](https://koarge.com)**
+</details>
 
-### CiteWidget: AI answers with the page that proves them
-
-<a href="https://citewidget.com"><img src="images/citewidget.webp" alt="CiteWidget home page: Answer every question with the page that proves it" width="100%"></a>
-
-CiteWidget is a chat widget that answers from a company's own PDFs and web pages, cites the page, and opens the PDF with the passage highlighted.
+<details>
+<summary><b>How CiteWidget is built</b></summary>
+<br>
 
 - **Search:** vector and keyword search together, followed by a reranking step
 - **Honest answers:** claims are checked against the source, and it says so when the documents have no answer
@@ -43,13 +43,11 @@ CiteWidget is a chat widget that answers from a company's own PDFs and web pages
 
 `Python` `FastAPI` `PostgreSQL` `pgvector` `TypeScript` `Hono` `React` `Astro` `Docker`
 
-**[citewidget.com](https://citewidget.com)**
+</details>
 
-### WearOwn: a wardrobe app for women
-
-<a href="https://wearown.com"><img src="images/wearown.webp" alt="WearOwn home page: Know what to wear, from what you already own" width="100%"></a>
-
-WearOwn turns photos of a woman's own clothes into outfits, plans for events and a diary of what she wore. It is a mobile app with its own server and website, now open to testers.
+<details>
+<summary><b>How WearOwn is built</b></summary>
+<br>
 
 - **AI features:** virtual try-on and a stylist that answers from her own wardrobe
 - **Made for real clothes:** suits stay together, unstitched cloth can be seen as a finished suit, and tailor dates are tracked
@@ -57,26 +55,52 @@ WearOwn turns photos of a woman's own clothes into outfits, plans for events and
 
 `React Native` `Expo` `Python` `FastAPI` `PostgreSQL` `Amazon S3` `Next.js`
 
-**[wearown.com](https://wearown.com)**
+</details>
 
-## More work
+<details>
+<summary><b>How Mera Dhaaba is built</b></summary>
+<br>
 
-| Project | What it does | Built with |
-|:--|:--|:--|
-| [**Email API platform**](https://github.com/mohiodindev/email-api-saas) | Sends email through several providers, skips one that keeps failing, and handles quotas, signed webhooks and Stripe billing | Node.js, PostgreSQL, Redis, BullMQ |
-| [**Stripe donation widget**](https://github.com/mohiodindev/stripe-widget) | A donation popup for any website that pays each organization directly | Node.js, Stripe Connect, React |
-| **Mera Dhaaba** (private) | Diners scan a QR code at the table, order and follow the order live, while the restaurant manages its menu, tables and bills | Node.js, MongoDB, Socket.io, React |
-| **Dubbing worker** (private) | Transcribes speech, translates it and speaks it in a cloned voice, on a GPU that runs only when needed | Python, Whisper, Docker |
-| [**CI/CD pipeline demo**](https://github.com/mohiodindev/github-cicd-demo) | Moves code from dev to stage, pre-prod and production, with a path for hotfixes | GitHub Actions, Jest |
+- **At the table:** each table has its own QR code, which opens the restaurant's menu for that table
+- **Live status:** when the kitchen changes an order, the diner's page changes with it
+- **For the restaurant:** menu, tables, orders and printed bills in one dashboard
+
+`Node.js` `Express` `MongoDB` `Socket.io` `React` `Firebase`
+
+</details>
+
+## What I build by
+
+> "Simplicity is prerequisite for reliability."<br>
+> Edsger W. Dijkstra
+
+Four rules I keep coming back to, each shown by something I built.
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/rule-payment-dark.svg"><img src="images/rule-payment-light.svg" width="420" alt="Count every payment once. In Koarge a card is charged, the order is paid, the receipt is sent, a repeated Stripe event is skipped, and a refund turns the files off"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/rule-source-dark.svg"><img src="images/rule-source-light.svg" width="420" alt="Show the source. In CiteWidget the answer points to the highlighted line on page 3 of the PDF"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/rule-ask-dark.svg"><img src="images/rule-ask-light.svg" width="420" alt="Ask only when it is needed. In WearOwn adding clothes, looks for today and the diary need no account, and the AI try-on asks her to sign in"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/rule-failure-dark.svg"><img src="images/rule-failure-light.svg" width="420" alt="Expect things to fail. In the Email API one provider is failing, so email goes through the next"></picture>
+</p>
+
+## Client platforms
+
+- **Coaching and membership**<br>Main developer of the API, two admin portals, the member app and the staff app: programmes, bookings, check-ins, coins with in-app purchases, and business insights.<br>`Node.js` `MongoDB` `React` `React Native` `Socket.io`
+- **Taxi dispatch**<br>Payments in a team project: Stripe plans, subscriptions and webhooks for taxi companies.<br>`Node.js` `MongoDB` `Stripe`
+
+## More projects
+
+- [**Email API platform**](https://github.com/mohiodindev/email-api-saas)<br>Sends email through several providers, with quotas, signed webhooks and Stripe billing.<br>`Node.js` `PostgreSQL` `Redis` `BullMQ`
+- [**Stripe donation widget**](https://github.com/mohiodindev/stripe-widget)<br>A donation popup for any website that pays each organization directly.<br>`Node.js` `Stripe Connect` `React`
+- **Banknote checker** (in development)<br>Guides the user to photograph a Pakistani note, reads its value and serial numbers, and explains how to check it by hand.<br>`Flutter` `Rust`
+- **Dubbing worker**<br>Transcribes speech, translates it and speaks it in a cloned voice, on a GPU that runs only when needed.<br>`Python` `Whisper` `Docker`
+- **Hook audit** (in development)<br>Checks on the user's own machine that Claude Code hooks are healthy and unchanged.<br>`Rust`
+- [**CI/CD pipeline demo**](https://github.com/mohiodindev/github-cicd-demo)<br>Moves code from dev to stage, pre-prod and production, with a path for hotfixes.<br>`GitHub Actions` `Jest`
 
 ## Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,ts,js,python,fastapi" alt="Node.js, Express, TypeScript, JavaScript, Python, FastAPI" height="44"><br>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,astro,laravel" alt="React and React Native, Next.js, Redux, Tailwind CSS, Astro, Laravel" height="44"><br>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,aws,githubactions" alt="PostgreSQL, MongoDB, Redis, Docker, AWS, GitHub Actions" height="44">
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tools-dark.svg"><img src="images/tools-light.svg" width="470" alt="Node.js, Express, TypeScript, JavaScript, Python, FastAPI, Rust, React and React Native, Next.js, Flutter, Tailwind CSS, Astro, Laravel, PostgreSQL, MongoDB, Redis, Docker, Nginx, AWS, GitHub Actions"></picture>
 
-## Work with me
+## Let's build something that lasts
 
-I take on payment and subscription systems, AI features over a company's own documents, and full products from the first screen to deployment. Tell me what you are building on [Upwork](https://www.upwork.com/freelancers/~01327e1dc1437b0ebc) or [LinkedIn](https://www.linkedin.com/in/ghulammohiodin/).
+If you have a product to start, or one that has to stop breaking, tell me about it on [Upwork](https://www.upwork.com/freelancers/~01327e1dc1437b0ebc) or [LinkedIn](https://www.linkedin.com/in/ghulammohiodin/).
